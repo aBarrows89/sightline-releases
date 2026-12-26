@@ -1,0 +1,40 @@
+name: Publish Sightline OTA Release
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'latest.json'
+      - 'staging/*.apk'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout releases repo
+        uses: actions/checkout@v4
+
+      - name: Publish GitHub Release from latest.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION=$(jq -r '.versionName' latest.json)
+          NOTES=$(jq -r '.releaseNotes' latest.json)
+          TAG="v${VERSION}"
+          APK_FILE="staging/Sightline-${TAG}.apk"
+          if [ ! -f "$APK_FILE" ]; then
+            echo "No APK found at $APK_FILE"
+            exit 1
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK_FILE" --clobber
+            gh release edit "$TAG" --notes "$NOTES"
+          else
+            gh release create "$TAG" "$APK_FILE" \
+              --title "Sightline ${TAG}" \
+              --notes "$NOTES"
+          fi
