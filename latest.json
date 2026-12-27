@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.3.3",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.3.3/Sightline-v1.3.3.apk",
-  "releaseNotes": "Zero-hallucination isolated Vision Brain (clean literal eyes, temp 0.1, zero profile/chat-history bias, auto-cleans legacy seeded fact) + all v1.3.2 fixes (smooth 24fps video, reliable Hey Jarvis wake + Hang Up, meal logging, and ~3x/week weigh-ins)."
+  "versionCode": 10,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.4.0/Sightline-v1.4.0.apk",
+  "releaseNotes": "Offline 5MB neural wake-word engine (never pauses Spotify in standby!), Spotify plays lightly underneath Jarvis answers (MAY_DUCK), smart 6.5s auto-hangup when you stop talking to her, plus zero-hallucination isolated Vision Brain, smooth 24fps video, meal logging, and ~3x/week weigh-ins."
 }
