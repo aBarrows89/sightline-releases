@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.6.0/Sightline-v1.6.0.apk",
-  "releaseNotes": "v1.6.0: Live Weather & How-to-Dress Advisor (zero API key, Open-Meteo GPS/city/IP forecast with temp, high/low, rain, wind, UV, and tailored outfit advice for everyday, riding/KTM, workouts, or work) + custom synthesized musical Wake Chimes replacing the harsh phone beep (5 chimes with 1-tap preview in Settings: Jarvis Pulse default, Soft Chime, Triple Spark, Sub Ping, Silent)."
+  "versionCode": 14,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.7.0/Sightline-v1.7.0.apk",
+  "releaseNotes": "v1.7.0 mega companion release (32MB): All-day self-healing wake word (45s silence-gated KWS stream reset + automatic AudioRecord recovery + 30-min WakeLock heartbeat), Hands-Free Notification Whisperer & Direct Voice Reply, Auto-Wake & Auto-Sleep on Meta Ray-Ban Bluetooth connect/disconnect, Offline Timers & Reminders, 1-Command Morning Briefing, Live Web Search & GPS Nearby Places, Point-and-Translate for foreign signs/menus, and Private Daily Journal memory (Room v3)."
 }
