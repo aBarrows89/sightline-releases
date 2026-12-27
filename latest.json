@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.7.0/Sightline-v1.7.0.apk",
-  "releaseNotes": "v1.7.0 mega companion release (32MB): All-day self-healing wake word (45s silence-gated KWS stream reset + automatic AudioRecord recovery + 30-min WakeLock heartbeat), Hands-Free Notification Whisperer & Direct Voice Reply, Auto-Wake & Auto-Sleep on Meta Ray-Ban Bluetooth connect/disconnect, Offline Timers & Reminders, 1-Command Morning Briefing, Live Web Search & GPS Nearby Places, Point-and-Translate for foreign signs/menus, and Private Daily Journal memory (Room v3)."
+  "versionCode": 15,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.7.1/Sightline-v1.7.1.apk",
+  "releaseNotes": "v1.7.1: Saying 'Hey Jarvis' now plays your selected activation chime and immediately greets you with 'Hey, what's up?' in Grok Voice (or your phone voice when offline). Includes all v1.7.0 upgrades (all-day self-healing wake word, weather & outfit advisor, 5 custom wake chimes, notification whisperer & voice reply, Bluetooth auto-wake/sleep, offline timers, morning briefing, live search/places, point-and-translate, and daily journal)."
 }
