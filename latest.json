@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.2",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.7.2/Sightline-v1.7.2.apk",
-  "releaseNotes": "v1.7.2: Fixed silent activation chime on Meta Ray-Ban glasses & vibrate mode by switching WakeChimePlayer to USAGE_MEDIA + MODE_STREAM with Bluetooth A2DP lead-in/drain padding and stronger volume. Includes 'Hey, what's up?' wake greeting and all v1.7.0 companion features."
+  "versionCode": 17,
+  "versionName": "1.7.3",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.7.3/Sightline-v1.7.3.apk",
+  "releaseNotes": "v1.7.3: Spotify now smoothly DIMS instead of muting or pausing when saying 'Hey Jarvis' (Google-Maps-style USAGE_ASSISTANCE_NAVIGATION_GUIDANCE ducking, live AudioPlaybackCallback + 4s grace window, built-in mic pinning to prevent Bluetooth HFP/SCO muting A2DP, and crisp activation chime over dimmed music followed by 'Hey, what's up?')."
 }
