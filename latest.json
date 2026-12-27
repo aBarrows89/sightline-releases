@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.7.3",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.7.3/Sightline-v1.7.3.apk",
-  "releaseNotes": "v1.7.3: Spotify now smoothly DIMS instead of muting or pausing when saying 'Hey Jarvis' (Google-Maps-style USAGE_ASSISTANCE_NAVIGATION_GUIDANCE ducking, live AudioPlaybackCallback + 4s grace window, built-in mic pinning to prevent Bluetooth HFP/SCO muting A2DP, and crisp activation chime over dimmed music followed by 'Hey, what's up?')."
+  "versionCode": 18,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.0/Sightline-v1.8.0.apk",
+  "releaseNotes": "v1.8.0: Meta Ray-Ban live camera stream now auto-starts on app open, Bluetooth reconnect, and 'Hey Jarvis' wake; Spotify never pauses (permanently stays in stereo A2DP with no SCO/VOICE_COMMUNICATION switching, adds Spotify-safe raw AudioRecord + OpenAI Whisper capture, adds mediaPlayback FGS for Android 15/16 background ducking, and re-asserts ducking on every Jarvis reply)."
 }
