@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.8.4",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.4/Sightline-v1.8.4.apk",
-  "releaseNotes": "v1.8.4: Fixed Jarvis not hearing anything after 'Hey, what's up?' (removed the v1.8.3 hard-zero MicNoiseGate, MIC-incompatible AcousticEchoCanceler/NoiseSuppressor attenuation, and overly strict 0.72 server_vad threshold so clean 16 kHz voice streams straight to Grok Voice 3.0) + fixed missing activation chime (switched WakeChimePlayer to the proven Meta Ray-Ban ducking speech AudioAttributes with 240 ms A2DP wake lead-in, fuller chime notes, and awaited playback before Grok connects)."
+  "versionCode": 23,
+  "versionName": "1.8.5",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.5/Sightline-v1.8.5.apk",
+  "releaseNotes": "v1.8.5: Full AirPods & Bluetooth earbuds support (auto-arm wake standby over stereo A2DP, stays awake when switching between glasses & AirPods); locked-phone reliability (promotes all FGS types once in foreground, updates status via NotificationManager without background startForeground crashes, holds PartialWakeLock + low-latency WifiLock, 2.5s stop debounce); instant barge-in interruption (response.cancel + in-flight audio suppression + synchronized AudioTrack flush); stopped false 'Bless you!' triggers; stopped repeated weather/answers; calmed background noise via VOICE_RECOGNITION + gentle -15 dB soft expander + 0.60 server_vad."
 }
