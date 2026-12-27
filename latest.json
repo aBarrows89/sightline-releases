@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.4.0/Sightline-v1.4.0.apk",
-  "releaseNotes": "Offline 5MB neural wake-word engine (never pauses Spotify in standby!), Spotify plays lightly underneath Jarvis answers (MAY_DUCK), smart 6.5s auto-hangup when you stop talking to her, plus zero-hallucination isolated Vision Brain, smooth 24fps video, meal logging, and ~3x/week weigh-ins."
+  "versionCode": 11,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.5.0/Sightline-v1.5.0.apk",
+  "releaseNotes": "v1.5.0 mega-upgrade (32MB half-size arm64 APK): Bulletproof PackageInstaller.Session OTA updater, 3-frame Laplacian sharpness picker + wake pre-capture + offline ML Kit OCR for desert Label Reader/Remember This, silent auto-memory extraction, voice meal undo/edit, 7-day rolling weight average, evening protein check-in, wake-word sensitivity slider + live mic bar + lock-screen 'Talk Now' action, real on-device YIN chromatic guitar tuner + scale match, swappable OpenAI (GPT-4o) brain, and 1-tap JSON memory backup/restore."
 }
