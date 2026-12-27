@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.1",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.3.1/Sightline-v1.3.1.apk",
-  "releaseNotes": "Always-on background voice/glasses service + fixed Grok API key saving, live Grok Voice activation, live key verification, and grok-4.3 multimodal upgrade!"
+  "versionCode": 8,
+  "versionName": "1.3.2",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.3.2/Sightline-v1.3.2.apk",
+  "releaseNotes": "Smooth 24fps glasses video, honest grounded vision (no more phantom treadmill!), reliable Hey Jarvis wake-up + instant voice/button Hang Up, reliable voice & camera meal logging, and ~3x/week weigh-in check-ins!"
 }
