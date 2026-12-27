@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.2/Sightline-v1.8.2.apk",
-  "releaseNotes": "v1.8.2: Fixed mid-conversation dropouts (blocked sleep timer during tool execution, 15s post-speech follow-up window + Bluetooth audio drain cushion, removed 'cool'/'got it'/'thanks' from instant hang-up, transparent WebSocket auto-resume); on-demand Meta glasses live camera stream with keep-active confirmation; blocked phantom/made-up meal logging."
+  "versionCode": 21,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.3/Sightline-v1.8.3.apk",
+  "releaseNotes": "v1.8.3: Stopped Jarvis from picking up background noise & answering random things — attached Android hardware NoiseSuppressor & AcousticEchoCanceler across Grok Voice, OpenAI Whisper, and Wake Standby; added adaptive MicNoiseGate (zeros room/TV/pocket noise to digital silence before server_vad + raises barge-in threshold while Jarvis speaks); tuned Grok server_vad threshold to 0.72 + added background-noise ignore rule; filtered Whisper silence hallucinations."
 }
