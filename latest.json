@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.1/Sightline-v1.8.1.apk",
-  "releaseNotes": "v1.8.1: Meta Ray-Ban live stream now stays OFF until you ask Jarvis to look at something, spins up on demand, then asks 'Want me to keep the live stream on?' (keeps it on if you say yes, turns it off immediately on no or auto-closes on hang-up to save battery); blocked phantom/made-up meal logging on startup and non-food phrases."
+  "versionCode": 20,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.2/Sightline-v1.8.2.apk",
+  "releaseNotes": "v1.8.2: Fixed mid-conversation dropouts (blocked sleep timer during tool execution, 15s post-speech follow-up window + Bluetooth audio drain cushion, removed 'cool'/'got it'/'thanks' from instant hang-up, transparent WebSocket auto-resume); on-demand Meta glasses live camera stream with keep-active confirmation; blocked phantom/made-up meal logging."
 }
