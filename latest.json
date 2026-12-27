@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.3/Sightline-v1.8.3.apk",
-  "releaseNotes": "v1.8.3: Stopped Jarvis from picking up background noise & answering random things — attached Android hardware NoiseSuppressor & AcousticEchoCanceler across Grok Voice, OpenAI Whisper, and Wake Standby; added adaptive MicNoiseGate (zeros room/TV/pocket noise to digital silence before server_vad + raises barge-in threshold while Jarvis speaks); tuned Grok server_vad threshold to 0.72 + added background-noise ignore rule; filtered Whisper silence hallucinations."
+  "versionCode": 22,
+  "versionName": "1.8.4",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.4/Sightline-v1.8.4.apk",
+  "releaseNotes": "v1.8.4: Fixed Jarvis not hearing anything after 'Hey, what's up?' (removed the v1.8.3 hard-zero MicNoiseGate, MIC-incompatible AcousticEchoCanceler/NoiseSuppressor attenuation, and overly strict 0.72 server_vad threshold so clean 16 kHz voice streams straight to Grok Voice 3.0) + fixed missing activation chime (switched WakeChimePlayer to the proven Meta Ray-Ban ducking speech AudioAttributes with 240 ms A2DP wake lead-in, fuller chime notes, and awaited playback before Grok connects)."
 }
