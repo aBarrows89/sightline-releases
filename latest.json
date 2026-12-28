@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.9.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.0/Sightline-v1.9.0.apk",
-  "releaseNotes": "v1.9.0: Fixed v1.8.5 non-response bug (restored xAI-native server_vad schema, clear MIC gain, and fail-safe barge-in audio clearing); Layer 1 On-Device Neural Voiceprint ('My Voice Only' via offline NVIDIA NeMo SpeakerNet — 3-phrase enrollment & live Test in Settings locks wake word & chat to your voice); Layer 2 Human Conversation Guard (Second-Voice Auto-Sleep pauses quietly when another person talks, Silent Pause phrases like 'hold on' / 'one sec' / 'not talking to you' drop silently to standby, plus configurable follow-up window 4-20s & Single-Turn Public mode); Layer 3 On-Device SileroVAD neural speech filter; Layer 4 Crowd / Tap-to-Talk mode."
+  "versionCode": 25,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.1/Sightline-v1.9.1.apk",
+  "releaseNotes": "v1.9.1: Fixed 'Too quiet' during Voiceprint enrollment & testing — switched enrollment capture from low-gain VOICE_RECOGNITION to full-gain AudioSource.MIC (matching live Wake-Word Standby & Grok Voice 1:1), replaced whole-clip RMS rejection with dead-mic peak detection + gentle auto-normalization for SpeakerNet, and increased mic handoff pause to 550ms."
 }
