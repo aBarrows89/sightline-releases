@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.9.2",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.2/Sightline-v1.9.2.apk",
-  "releaseNotes": "v1.9.2: Fixed mid-conversation dropouts — tracks exact AudioTrack playback finish time so the follow-up sleep timer never starts while Jarvis is still speaking out loud; fixed live Voiceprint to accumulate ONLY active SileroVAD speech frames (peak-normalized, forgiving live threshold, 3 consecutive non-owner windows) so your own voice never triggers auto-sleep; tuned SileroVAD (0.32 threshold, 1.0s hangover) for soft/pocket speech; fixed casual 'hold on' / 'wait a second' mid-sentence false-pausing; upgraded silent auto-reconnect to 3 retries + 12s default follow-up window."
+  "versionCode": 27,
+  "versionName": "1.9.3",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.3/Sightline-v1.9.3.apk",
+  "releaseNotes": "v1.9.3: Eliminated voice audio stutter/choppiness and jumpy cutoffs — moved AudioTrack.write() off OkHttp's WebSocket reader thread onto a dedicated THREAD_PRIORITY_AUDIO writer with a 1.2s hardware ring buffer + 140ms pre-roll jitter cushion + instant generation-tagged barge-in flush; moved live Voiceprint scoring async off the mic thread; added acoustic speaker-bleed damping while Jarvis speaks (deliberate user barge-in >= 0.09 peak still cuts in immediately while glasses speaker bleed never cuts her off mid-sentence); added Patient Listener guidance."
 }
