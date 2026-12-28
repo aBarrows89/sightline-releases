@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.1/Sightline-v1.9.1.apk",
-  "releaseNotes": "v1.9.1: Fixed 'Too quiet' during Voiceprint enrollment & testing — switched enrollment capture from low-gain VOICE_RECOGNITION to full-gain AudioSource.MIC (matching live Wake-Word Standby & Grok Voice 1:1), replaced whole-clip RMS rejection with dead-mic peak detection + gentle auto-normalization for SpeakerNet, and increased mic handoff pause to 550ms."
+  "versionCode": 26,
+  "versionName": "1.9.2",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.2/Sightline-v1.9.2.apk",
+  "releaseNotes": "v1.9.2: Fixed mid-conversation dropouts — tracks exact AudioTrack playback finish time so the follow-up sleep timer never starts while Jarvis is still speaking out loud; fixed live Voiceprint to accumulate ONLY active SileroVAD speech frames (peak-normalized, forgiving live threshold, 3 consecutive non-owner windows) so your own voice never triggers auto-sleep; tuned SileroVAD (0.32 threshold, 1.0s hangover) for soft/pocket speech; fixed casual 'hold on' / 'wait a second' mid-sentence false-pausing; upgraded silent auto-reconnect to 3 retries + 12s default follow-up window."
 }
