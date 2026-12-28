@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.8.5",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.8.5/Sightline-v1.8.5.apk",
-  "releaseNotes": "v1.8.5: Full AirPods & Bluetooth earbuds support (auto-arm wake standby over stereo A2DP, stays awake when switching between glasses & AirPods); locked-phone reliability (promotes all FGS types once in foreground, updates status via NotificationManager without background startForeground crashes, holds PartialWakeLock + low-latency WifiLock, 2.5s stop debounce); instant barge-in interruption (response.cancel + in-flight audio suppression + synchronized AudioTrack flush); stopped false 'Bless you!' triggers; stopped repeated weather/answers; calmed background noise via VOICE_RECOGNITION + gentle -15 dB soft expander + 0.60 server_vad."
+  "versionCode": 24,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.0/Sightline-v1.9.0.apk",
+  "releaseNotes": "v1.9.0: Fixed v1.8.5 non-response bug (restored xAI-native server_vad schema, clear MIC gain, and fail-safe barge-in audio clearing); Layer 1 On-Device Neural Voiceprint ('My Voice Only' via offline NVIDIA NeMo SpeakerNet — 3-phrase enrollment & live Test in Settings locks wake word & chat to your voice); Layer 2 Human Conversation Guard (Second-Voice Auto-Sleep pauses quietly when another person talks, Silent Pause phrases like 'hold on' / 'one sec' / 'not talking to you' drop silently to standby, plus configurable follow-up window 4-20s & Single-Turn Public mode); Layer 3 On-Device SileroVAD neural speech filter; Layer 4 Crowd / Tap-to-Talk mode."
 }
