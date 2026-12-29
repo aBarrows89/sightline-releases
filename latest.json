@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.2.0/Sightline-v2.2.0.apk",
-  "releaseNotes": "v2.2.0 (Holographic J.A.R.V.I.S. Portal UI Redesign): 1) Redesigned Home screen around an animated 60fps Holographic J.A.R.V.I.S. Portal Core (counter-rotating HUD arcs, radial telemetry ticks, state-reactive energy iris), compact collapsible Meta Glasses camera drawer, Today at a Glance cards, and 4 quick actions; 2) Streamlined 4-tab navigation (Home, Tracker, Memory, Settings) with top-bar Brain switcher pill and clean segmented sub-tabs; 3) Reorganized Settings into Essentials + 4 collapsible Accordion sections with Grok AI Concierge Calling preview and Android 15/16 Restricted Settings helper; 4) Fixed the Android 15/16 Restricted SMS permission warning popup on app launch."
+  "versionCode": 31,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.3.0/Sightline-v2.3.0.apk",
+  "releaseNotes": "v2.3.0 (Always-There Mode + Mid-Sentence Protection & 20-Turn Memory): 1) 1-Tap Always-There Mode right below the J.A.R.V.I.S. Portal — Jarvis stays quietly present with NO wake word needed while TV-Proof Voiceprint blocks TV & others and Spotify plays at 100% until she speaks; 2) Mid-Sentence Cutoff Protection & Fragment Stitching — patient 2.15s pause window (1.8s in Grok Realtime) + automatic stitching of cliffhanger pauses into one complete thought before calling the AI; 3) Tighter 20-Turn Rolling Memory — expanded BrainRouter & MemoryRepository history to 20 turns with explicit mid-sentence continuity rules."
 }
