@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.9.3",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v1.9.3/Sightline-v1.9.3.apk",
-  "releaseNotes": "v1.9.3: Eliminated voice audio stutter/choppiness and jumpy cutoffs — moved AudioTrack.write() off OkHttp's WebSocket reader thread onto a dedicated THREAD_PRIORITY_AUDIO writer with a 1.2s hardware ring buffer + 140ms pre-roll jitter cushion + instant generation-tagged barge-in flush; moved live Voiceprint scoring async off the mic thread; added acoustic speaker-bleed damping while Jarvis speaks (deliberate user barge-in >= 0.09 peak still cuts in immediately while glasses speaker bleed never cuts her off mid-sentence); added Patient Listener guidance."
+  "versionCode": 28,
+  "versionName": "2.0.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.0.0/Sightline-v2.0.0.apk",
+  "releaseNotes": "v2.0.0: 1) Strictly AirPods & Meta Glasses Audio Only (never phone speaker) — hard-pins Grok Realtime, OpenAI Neural TTS, Android TTS, and chimes to Bluetooth wearables; 2) Smart Adaptive Wearable Mic + crisp 24 kHz audio — uses close-to-face AirPods/Meta glasses mic when quiet and auto-switches to stereo A2DP + phone mic whenever Spotify plays so music smoothly dims and never pauses; 3) Slim 10-Tool Architecture + Auto Deep-Brain Escalation (Claude / Grok 4.3 / GPT-4o) + 12-turn continuous cross-session memory; 4) Full Hands-Free Phone & App Control (open any app, Google Maps navigation, YouTube search, call/SMS contacts, media/volume/flashlight/alarms, plus in-app read/tap/type/scroll via optional Accessibility Service); 5) 1-Tap High-IQ Deep Voice Mode (SileroVAD + gpt-4o-mini-transcribe -> Flagship Brain -> Streaming 24 kHz Neural Voice)."
 }
