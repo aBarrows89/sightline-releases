@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.1.0/Sightline-v2.1.0.apk",
-  "releaseNotes": "v2.1.0 (TV-Proof Hard-Gated Voice): 1) Pre-AI Speaker & Loudness Gate in High-IQ Mode — verifies enrolled Owner Voiceprint + close-to-face loudness locally BEFORE transcribing or calling any LLM so TV dialogue & room chatter are dropped locally and NEVER trigger random replies; 2) Hard Zero-Silence Gate + Buffer Wipe in Grok Realtime — sends true digital silence (not 0.12x gain) for TV/background noise and immediately sends input_audio_buffer.clear + response.cancel if a non-owner voice is detected; 3) TV-Proof Wake Verification — near-field wake loudness check, peak-normalized Voiceprint matching, tighter 0.33 wake threshold, and shorter 6s follow-up window; 4) High-IQ Turn-Gated Mode enabled by default when OpenAI key is saved, with a 1-tap TV-Proof Mode toggle in Settings."
+  "versionCode": 30,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.2.0/Sightline-v2.2.0.apk",
+  "releaseNotes": "v2.2.0 (Holographic J.A.R.V.I.S. Portal UI Redesign): 1) Redesigned Home screen around an animated 60fps Holographic J.A.R.V.I.S. Portal Core (counter-rotating HUD arcs, radial telemetry ticks, state-reactive energy iris), compact collapsible Meta Glasses camera drawer, Today at a Glance cards, and 4 quick actions; 2) Streamlined 4-tab navigation (Home, Tracker, Memory, Settings) with top-bar Brain switcher pill and clean segmented sub-tabs; 3) Reorganized Settings into Essentials + 4 collapsible Accordion sections with Grok AI Concierge Calling preview and Android 15/16 Restricted Settings helper; 4) Fixed the Android 15/16 Restricted SMS permission warning popup on app launch."
 }
