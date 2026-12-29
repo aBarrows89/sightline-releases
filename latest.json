@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.3.2",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.3.2/Sightline-v2.3.2.apk",
-  "releaseNotes": "v2.3.2 (Wake Greeting AudioTrack Drain Fix + Mid-Conversation Resilience): 1) Fixed silent 'Hey, what's up?' greeting — OpenAiTtsPlayer now drains the full written PCM duration + 280ms Bluetooth A2DP tail before releasing AudioTrack (previously short <1s replies fit inside the 48 KB buffer and were stopped/deleted before playing!), with automatic gpt-4o-mini-tts -> tts-1 fallback; 2) Clean A2DP wake greeting handoff — WakeChimePlayer releases its AudioTrack cleanly before 'Hey, what's up?' plays to full completion on A2DP stereo (no premature SCO switch or barge-in killer); 3) Stopped mid-conversation silent hang-ups — trimmed 2.15s trailing pause silence before SpeakerNet Voiceprint, removed the 1-strike turnCount>0 instant hang-up (now requires 3 consecutive non-owner clips), added 3x AudioRecord reopen retry after barge-in, and guarded utterance handling against uncaught exceptions."
+  "versionCode": 34,
+  "versionName": "2.3.3",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.3.3/Sightline-v2.3.3.apk",
+  "releaseNotes": "v2.3.3 (Flirty Female Companion Persona + Candid Adult Conversation): 1) Explicit Female Identity (she/her) — Jarvis clearly knows she is a confident, witty young woman across Grok Realtime, Grok Brain, Claude, and OpenAI; 2) Flirty, Playful & Candid Tone — warmer, teasing feminine charm while reading the room for serious venting, plus relaxed, non-judgmental openness on sensitive adult/intimate topics (no preachy disclaimers); 3) Matching Neural Voice Tone — updated gpt-4o-mini-tts vocal instructions for a warm, confident, playfully flirty young female delivery."
 }
