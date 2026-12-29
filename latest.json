@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.4.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.4.0/Sightline-v2.4.0.apk",
-  "releaseNotes": "v2.4.0 (Zero-Robot Real Voice Greeting + Hidden Roleplay/Work Modes + Human-Like Dynamic Voice): 1) Eliminated Robot Wake Greeting — High-IQ mode silently pre-warms & caches OpenAI's real neural 'Hey, what's up?' on startup, and Grok Realtime captures & caches Grok's own exact ara/eve PCM on disk for <50ms matching voice every wake (zero Android robot TTS when online); 2) Hidden Easter-Egg Roleplay & Instant Work Mode (no UI clutter) — cue fantasy/intimate roleplay naturally (auto-routed to Grok so OpenAI/Claude filters never break character) or say 'work mode' / 'be professional' to snap into crisp executive Jarvis; 3) Dynamic Mood-Matched Voice Delivery — gpt-4o-mini-tts automatically shifts tone, pacing, and warmth per turn (soft/breathy intimate, grounded empathetic support, crisp executive, or playful banter); 4) More Human-Like Memory & Cadence — fixed all 3 cloud brains to pass all 20 turns (was 8), warmed chat temperature (0.85 / 0.92 roleplay), added time-of-day energy, and stripped AI clichés."
+  "versionCode": 36,
+  "versionName": "2.4.1",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.4.1/Sightline-v2.4.1.apk",
+  "releaseNotes": "v2.4.1 (Patient End-of-Speech Fix + Dead Bluetooth SCO Auto-Heal): 1) Stops Replying Before You Finish (Both Modes) — extended High-IQ trailing silence to 2.85s (45s max turn), fixed soft-speech dropouts when SileroVAD blinks false, lowered SileroVAD threshold to 0.24 / 0.80s hold, and added a 1.15s silent patience buffer in Grok Realtime (~1.65s total pause patience) that silently cancels premature replies before a single syllable plays if you keep talking; 2) Dead Bluetooth SCO Auto-Heal — both High-IQ and Grok Realtime now detect when AirPods / Meta glasses Bluetooth SCO stalls and delivers 1.2s of exact digital zeros, immediately dropping SCO and auto-healing to the built-in mic so Jarvis never goes deaf mid-conversation."
 }
