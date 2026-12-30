@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "2.4.1",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.4.1/Sightline-v2.4.1.apk",
-  "releaseNotes": "v2.4.1 (Patient End-of-Speech Fix + Dead Bluetooth SCO Auto-Heal): 1) Stops Replying Before You Finish (Both Modes) — extended High-IQ trailing silence to 2.85s (45s max turn), fixed soft-speech dropouts when SileroVAD blinks false, lowered SileroVAD threshold to 0.24 / 0.80s hold, and added a 1.15s silent patience buffer in Grok Realtime (~1.65s total pause patience) that silently cancels premature replies before a single syllable plays if you keep talking; 2) Dead Bluetooth SCO Auto-Heal — both High-IQ and Grok Realtime now detect when AirPods / Meta glasses Bluetooth SCO stalls and delivers 1.2s of exact digital zeros, immediately dropping SCO and auto-healing to the built-in mic so Jarvis never goes deaf mid-conversation."
+  "versionCode": 37,
+  "versionName": "2.4.2",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.4.2/Sightline-v2.4.2.apk",
+  "releaseNotes": "v2.4.2 (Treadmill Mode Spotify-Safe Audio Lock): 1) Strict Stereo A2DP Lock in Treadmill / Workout Mode — never flips Bluetooth to HFP SCO / MODE_IN_COMMUNICATION while Treadmill/Workout mode or an active workout is running (plus a 30s music grace window across song transitions), so Spotify stays unpaused in full stereo; 2) Instant Ducking Focus Release — proactive Treadmill Buddy check-ins, wake greetings, High-IQ replies, and Grok Realtime replies now hold transient MAY_DUCK focus ONLY while Jarvis is actively speaking and immediately abandon it the millisecond she finishes so Spotify swells right back to 100%."
 }
