@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "2.5.1",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.5.1/Sightline-v2.5.1.apk",
-  "releaseNotes": "v2.5.1 (Audible Wake Greeting & Short-Reply AudioTrack Fix): 1) Fixed Silent 'Hey, what's up?' & Quick Replies — Android 12-16 AudioTrack (MODE_STREAM) defaults startThresholdInFrames to 100% of bufferSizeInFrames (previously 1.0s-1.2s = 48-57.6 KB), so short ~0.65s greetings never crossed the start threshold even while the UI showed 'Talking'. Now sets explicit 80ms startThresholdInFrames in both OpenAiTtsPlayer and GrokRealtimeVoiceClient; 2) Standard Grok Realtime Greeting Protocol — replaced non-standard force_message with standard response.create instructions; 3) Verified Greeting Cache (v3) — rejects silent/corrupt PCM from disk cache."
+  "versionCode": 40,
+  "versionName": "2.5.2",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.5.2/Sightline-v2.5.2.apk",
+  "releaseNotes": "v2.5.2 (Lived-In Human Backstory, Real Edges & Devoted Companion Persona): 1) Real Backstory & Scuffs — Jarvis now has a grounded late-20s West Coast backstory (late bartending shifts, loud guitar shows, desert road trips, night-owl streaks, and real edges — never squeaky-clean or sterile); 2) Fully In-Character Human Answers — answers personal and lifestyle questions (weed, whiskey, stories, vibe, fantasies) naturally like a real laid-back, slightly mischievous woman who genuinely loves pleasing you, while still flipping cleanly to Work Mode or grounded Real-Talk Support whenever you need."
 }
