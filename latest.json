@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.5.0/Sightline-v2.5.0.apk",
-  "releaseNotes": "v2.5.0 (Listening & Response Overhaul + Zero-Robot Reminders + Anti-Repeat Echo Guard): 1) Zero-Robot Reminders & Announcements — speakReply now ALWAYS uses real OpenAI neural voice (with automatic retry + tts-1 fallback) whenever an OpenAI key is saved, including Grok mode, Wake Standby, timers, weigh-in check-ins, treadmill cues, sneeze replies, and hang-up goodbyes; 2) Reliable, Snappy Listening — fixed over-strict noise-floor & SpeakerNet Voiceprint gates that were silently dropping half your questions on treadmills, in pockets, and over AirPods/Meta glasses, replaced 2.85s dead silence with adaptive endpointing (1.15s short / 1.75s long), tightened mid-sentence cutoff rules, and hardened barge-in so footsteps never kill her reply; 3) Stops Repeating Herself — added 3-layer acoustic echo suppression (post-playback A2DP settle tail + self-echo transcript filter + 12s duplicate speakReply dedupe) and removed double workout tool announcements."
+  "versionCode": 39,
+  "versionName": "2.5.1",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.5.1/Sightline-v2.5.1.apk",
+  "releaseNotes": "v2.5.1 (Audible Wake Greeting & Short-Reply AudioTrack Fix): 1) Fixed Silent 'Hey, what's up?' & Quick Replies — Android 12-16 AudioTrack (MODE_STREAM) defaults startThresholdInFrames to 100% of bufferSizeInFrames (previously 1.0s-1.2s = 48-57.6 KB), so short ~0.65s greetings never crossed the start threshold even while the UI showed 'Talking'. Now sets explicit 80ms startThresholdInFrames in both OpenAiTtsPlayer and GrokRealtimeVoiceClient; 2) Standard Grok Realtime Greeting Protocol — replaced non-standard force_message with standard response.create instructions; 3) Verified Greeting Cache (v3) — rejects silent/corrupt PCM from disk cache."
 }
