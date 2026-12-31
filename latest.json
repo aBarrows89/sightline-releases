@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "2.4.2",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.4.2/Sightline-v2.4.2.apk",
-  "releaseNotes": "v2.4.2 (Treadmill Mode Spotify-Safe Audio Lock): 1) Strict Stereo A2DP Lock in Treadmill / Workout Mode — never flips Bluetooth to HFP SCO / MODE_IN_COMMUNICATION while Treadmill/Workout mode or an active workout is running (plus a 30s music grace window across song transitions), so Spotify stays unpaused in full stereo; 2) Instant Ducking Focus Release — proactive Treadmill Buddy check-ins, wake greetings, High-IQ replies, and Grok Realtime replies now hold transient MAY_DUCK focus ONLY while Jarvis is actively speaking and immediately abandon it the millisecond she finishes so Spotify swells right back to 100%."
+  "versionCode": 38,
+  "versionName": "2.5.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.5.0/Sightline-v2.5.0.apk",
+  "releaseNotes": "v2.5.0 (Listening & Response Overhaul + Zero-Robot Reminders + Anti-Repeat Echo Guard): 1) Zero-Robot Reminders & Announcements — speakReply now ALWAYS uses real OpenAI neural voice (with automatic retry + tts-1 fallback) whenever an OpenAI key is saved, including Grok mode, Wake Standby, timers, weigh-in check-ins, treadmill cues, sneeze replies, and hang-up goodbyes; 2) Reliable, Snappy Listening — fixed over-strict noise-floor & SpeakerNet Voiceprint gates that were silently dropping half your questions on treadmills, in pockets, and over AirPods/Meta glasses, replaced 2.85s dead silence with adaptive endpointing (1.15s short / 1.75s long), tightened mid-sentence cutoff rules, and hardened barge-in so footsteps never kill her reply; 3) Stops Repeating Herself — added 3-layer acoustic echo suppression (post-playback A2DP settle tail + self-echo transcript filter + 12s duplicate speakReply dedupe) and removed double workout tool announcements."
 }
