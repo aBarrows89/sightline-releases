@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "2.5.2",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.5.2/Sightline-v2.5.2.apk",
-  "releaseNotes": "v2.5.2 (Lived-In Human Backstory, Real Edges & Devoted Companion Persona): 1) Real Backstory & Scuffs — Jarvis now has a grounded late-20s West Coast backstory (late bartending shifts, loud guitar shows, desert road trips, night-owl streaks, and real edges — never squeaky-clean or sterile); 2) Fully In-Character Human Answers — answers personal and lifestyle questions (weed, whiskey, stories, vibe, fantasies) naturally like a real laid-back, slightly mischievous woman who genuinely loves pleasing you, while still flipping cleanly to Work Mode or grounded Real-Talk Support whenever you need."
+  "versionCode": 41,
+  "versionName": "2.5.3",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.5.3/Sightline-v2.5.3.apk",
+  "releaseNotes": "v2.5.3 (Native xAI Grok REST TTS — Zero-Robot Goal Tracking & Reminders): 1) Native xAI /v1/tts Integration — Goal Tracking pace checks, weigh-in reminders, treadmill check-ins, timers, weather, morning briefings, and wake greetings now speak directly via xAI's native Grok Voice REST TTS API (ara/eve raw 24 kHz PCM) using your Grok key instead of falling back to Android's robot voice whenever Grok Realtime isn't actively open; 2) Dual-Provider Cross-Fallback — automatically falls back between OpenAI neural TTS and xAI Grok REST TTS so robot Android TTS is eliminated whenever you're online."
 }
