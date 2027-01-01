@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "2.7.0",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.7.0/Sightline-v2.7.0.apk",
-  "releaseNotes": "v2.7.0 (Opt-In Adult Mode, No Hidden Rerouting): 1) Removed the hidden keyword-triggered reroute of chats to Grok and the default-on unfiltered persona; Claude and OpenAI always get the standard persona with AI disclosure and 988 crisis guidance. 2) New opt-in Adult mode (18+), off by default: needs a Grok key, an 18+ confirmation and the screen lock; companion chat and voice go to Grok only, with on-device guardrails (adults only, consent, no real people), no chat logging or memory extraction, and no camera, memory, contacts or phone control while on. Turn it off in Settings or say \"turn off adult mode\"."
+  "versionCode": 45,
+  "versionName": "2.7.1",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.7.1/Sightline-v2.7.1.apk",
+  "releaseNotes": "v2.7.1: Settings improvements."
 }
