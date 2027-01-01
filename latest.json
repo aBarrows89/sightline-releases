@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "2.7.1",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.7.1/Sightline-v2.7.1.apk",
-  "releaseNotes": "v2.7.1: Settings improvements."
+  "versionCode": 46,
+  "versionName": "2.7.2",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.7.2/Sightline-v2.7.2.apk",
+  "releaseNotes": "v2.7.2: Reads back texts, calls, replies, taps and typing, and waits for your spoken yes."
 }
