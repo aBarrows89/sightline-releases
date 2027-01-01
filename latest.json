@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "2.6.1",
-  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.6.1/Sightline-v2.6.1.apk",
-  "releaseNotes": "v2.6.1 (Closed-Phone & Post-Conversation Wake Word Fix): 1) Rock-Solid Wake Word After Conversations — added instant AudioRecord forceStopCapture() in SpotifySafeSpeechCapture, clean 260ms AudioFlinger/Bluetooth SCO handoff + 5-attempt openMicRecorderWithRetry in LocalWakeWordEngine, and automatic background KWS recovery retries so hanging up NEVER gets stuck on lock-blocked Android SpeechRecognizer; 2) Closed-Phone / Pocket Wake Reliability — removed OEM hardware NoiseSuppressor that crushed muffled speech, added gentle 4.5x pocket AGC before Sherpa-ONNX KWS, cut exact-zero self-heal from 15s to 2.5s, relaxed muffled closed-phone peak & Voiceprint gates, and eliminated spurious foreground-service IDLE transitions."
+  "versionCode": 44,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/aBarrows89/sightline-releases/releases/download/v2.7.0/Sightline-v2.7.0.apk",
+  "releaseNotes": "v2.7.0 (Opt-In Adult Mode, No Hidden Rerouting): 1) Removed the hidden keyword-triggered reroute of chats to Grok and the default-on unfiltered persona; Claude and OpenAI always get the standard persona with AI disclosure and 988 crisis guidance. 2) New opt-in Adult mode (18+), off by default: needs a Grok key, an 18+ confirmation and the screen lock; companion chat and voice go to Grok only, with on-device guardrails (adults only, consent, no real people), no chat logging or memory extraction, and no camera, memory, contacts or phone control while on. Turn it off in Settings or say \"turn off adult mode\"."
 }
